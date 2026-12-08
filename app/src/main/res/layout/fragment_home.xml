@@ -148,6 +148,16 @@
                     android:backgroundTint="#2979FF"
                     android:text="Pertemuan 11" />
 
+                <Button
+                    android:id="@+id/btnToThirteenth"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnSpan="2"
+                    android:layout_columnWeight="1"
+                    android:layout_margin="4dp"
+                    android:backgroundTint="#2979FF"
+                    android:text="Pertemuan 13" />
+
             </GridLayout>
 
             <!-- Pertemuan 12: Cat Fact API -->

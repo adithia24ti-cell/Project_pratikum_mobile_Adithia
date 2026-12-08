@@ -19,6 +19,7 @@ import com.example.adithia_3tie.Data.Api.CatFactApiClient
 import com.example.adithia_3tie.Data.Api.PhotoApiClient
 import com.example.adithia_3tie.Home.pertemuan11.ElevenActivity
 import com.example.adithia_3tie.Home.pertemuan_10.TenthActivity
+import com.example.adithia_3tie.Home.pertemuan_13.ThirteenthActivity
 import com.example.adithia_3tie.Home.pertemuan_2.SecondActivity
 import com.example.adithia_3tie.Home.pertemuan_3.ThirdActivity
 import com.example.adithia_3tie.Home.pertemuan_4.FourthActivity
@@ -99,6 +100,11 @@ class FragmentHome : Fragment() {
         // Pertemuan 11
         binding.btnToEleven.setOnClickListener {
             startActivity(Intent(requireContext(), ElevenActivity::class.java))
+        }
+
+        // Pertemuan 13
+        binding.btnToThirteenth.setOnClickListener {
+            startActivity(Intent(requireContext(), ThirteenthActivity::class.java))
         }
 
         // Pertemuan 12: Cat Fact API

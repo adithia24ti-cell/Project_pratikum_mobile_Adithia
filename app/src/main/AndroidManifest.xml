@@ -4,6 +4,12 @@
     <!-- Pertemuan 5: izin akses internet (WebView) dan Pertemuan 10 (Glide memuat gambar dari URL) -->
     <uses-permission android:name="android.permission.INTERNET" />
 
+    <!-- Pertemuan 14: Camera Capture, Generate QR Code & Scan QR Code -->
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="28" /> <!-- Hanya untuk Android 9 ke bawah -->
+
     <application
         android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
@@ -13,6 +19,16 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.Rizky3TIB">
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
 
         <!-- Pertemuan 6: SplashScreenActivity (LAUNCHER / Halaman Pertama) -->
         <activity
@@ -101,6 +117,12 @@
             android:windowSoftInputMode="adjustResize" />
         <activity
             android:name=".Home.pertemuan11.ElevenActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Pertemuan 13 (modul Pertemuan 14: Camera Capture, QR Code) -->
+        <activity
+            android:name=".Home.pertemuan_13.ThirteenthActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
         <activity
